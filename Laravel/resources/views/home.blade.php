@@ -625,6 +625,20 @@
                     </div>
                 </div>
             </a>
+            
+            <!-- Expert: Ardian Kuniaki -->
+            <a href="{{ route('experts.ardian-kuniaki') }}" style="text-decoration: none; color: inherit; display: block;">
+                <div class="expert-card">
+                    <div class="expert-photo-wrapper">
+                        <img src="{{ asset('images/ardian.jpg') }}" alt="Ardian Kuniaki" class="expert-photo elegant-filter" style="object-position: top center;">
+                    </div>
+                    <div class="expert-info">
+                        <div class="expert-role" style="font-weight: 600; font-size: 13px; color: var(--accent); margin-bottom: 4px;">@if(app()->getLocale() === 'id') Analis Data @else Data Analyst @endif</div>
+                        <h3 class="expert-name">Ardian Kuniaki</h3>
+                        <p class="expert-bio" style="font-size: 14px; color: var(--text-muted); line-height: 1.5; margin-top: 8px;">@if(app()->getLocale() === 'id') Analis data yang berpengalaman dalam pengembangan dasbor, otomatisasi pelaporan, dan pemantauan kinerja program serta operasional. @else Data analyst with experience in dashboard development, automated reporting, and performance monitoring in healthcare and logistics. @endif</p>
+                    </div>
+                </div>
+            </a>
         </div>
     </div>
 </section>
