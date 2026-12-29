@@ -64,7 +64,7 @@ class GenerateSitemap extends Command
         } else {
             // Fallback daftar pakar
             $experts = [
-                'unang-mulkhan', 'abdul-darda', 'tauvik-muhammad', 'dimas-bayu-arya-putra',
+                'unang-mulkhan', 'abdul-darda', 'tauvik-muhammad', 'arie-nauvel-iskandar', 'dimas-bayu-arya-putra',
                 'syarif-hidayat', 'ambi-pradiptha', 'floren-wahyu-purwanto', 'ikomatussunniah',
                 'era-catur-prasetya', 'nadira-aulia-rulyani', 'agung-satrio-wicaksono',
                 'bayu-arie-fianto', 'nayla-adila-taqiyya', 'muhammad-nur-ar-royyan',

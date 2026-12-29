@@ -125,6 +125,20 @@
                 </div>
             </a>
             
+            <!-- Expert: Arie Nauvel Iskandar -->
+            <a href="{{ route('experts.arie-nauvel-iskandar') }}" style="text-decoration: none; color: inherit; display: block;">
+                <div class="expert-card">
+                    <div class="expert-photo-wrapper">
+                        <img src="{{ asset('images/arie.jpg') }}" alt="Arie Nauvel Iskandar" class="expert-photo elegant-filter" style="object-position: top center;">
+                    </div>
+                    <div class="expert-info">
+                        <div class="expert-role" style="font-weight: 600; font-size: 13px; color: var(--accent); margin-bottom: 4px;">@if(app()->getLocale() === 'id') Penasihat Senior @else Senior Adviser @endif</div>
+                        <h3 class="expert-name">Arie Nauvel Iskandar</h3>
+                        <p class="expert-bio" style="font-size: 14px; color: var(--text-muted); line-height: 1.5; margin-top: 8px;">@if(app()->getLocale() === 'id') Pakar hubungan publik dan pelibatan pemangku kepentingan dengan pengalaman lebih dari 25 tahun di berbagai sektor strategis Indonesia. @else Public affairs and stakeholder engagement professional with over 25 years of experience across key sectors in Indonesia. @endif</p>
+                    </div>
+                </div>
+            </a>
+            
             <!-- Expert 4 -->
             <a href="{{ route('experts.syarif-hidayat') }}" style="text-decoration: none; color: inherit; display: block;">
                 <div class="expert-card">

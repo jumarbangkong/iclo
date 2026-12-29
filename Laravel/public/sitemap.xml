@@ -66,6 +66,11 @@
     <priority>0.7</priority>
             </url>
     <url>
+    <loc>https://iclo.co.id/experts/arie-nauvel-iskandar</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+            </url>
+    <url>
     <loc>https://iclo.co.id/experts/bayu-arie-fianto</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

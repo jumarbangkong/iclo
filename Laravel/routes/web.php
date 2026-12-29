@@ -19,6 +19,7 @@ Route::get('/experts/{slug}', [PageController::class, 'expert'])->name('experts.
 Route::get('/experts/unang-mulkhan', [PageController::class, 'expert'])->defaults('slug', 'unang-mulkhan')->name('experts.unang-mulkhan');
 Route::get('/experts/abdul-darda', [PageController::class, 'expert'])->defaults('slug', 'abdul-darda')->name('experts.abdul-darda');
 Route::get('/experts/tauvik-muhammad', [PageController::class, 'expert'])->defaults('slug', 'tauvik-muhammad')->name('experts.tauvik-muhammad');
+Route::get('/experts/arie-nauvel-iskandar', [PageController::class, 'expert'])->defaults('slug', 'arie-nauvel-iskandar')->name('experts.arie-nauvel-iskandar');
 Route::get('/experts/dimas-bayu-arya-putra', [PageController::class, 'expert'])->defaults('slug', 'dimas-bayu-arya-putra')->name('experts.dimas-bayu-arya-putra');
 Route::get('/experts/syarif-hidayat', [PageController::class, 'expert'])->defaults('slug', 'syarif-hidayat')->name('experts.syarif-hidayat');
 Route::get('/experts/ambi-pradiptha', [PageController::class, 'expert'])->defaults('slug', 'ambi-pradiptha')->name('experts.ambi-pradiptha');
